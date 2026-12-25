@@ -35,7 +35,7 @@ Cuando se fijaron, ya se conocían el desempeño observado por sector y ámbito 
 
 | Archivo | Nombre en el proyecto | Dimensión |
 |---|---|---|
-| `2024_Base_APRENDER_-_Censal_-_Secundaria_5-6_año_-_Agregada_-_Desempeños_de_Matematica_in_.csv` | `aprender_2024_sec_mat.csv` | 1.175 × 1.035 [V] |
+| `2024 Base APRENDER - Censal - Secundaria 5-6 año - Agregada - Desempeños de Matematica(in).csv` | `aprender_2024_sec_mat.csv` | 1.175 × 1.035 [V] |
 
 - Fuente: datos abiertos de la Subsecretaría de Información y Evaluación Educativa (Secretaría de Educación de la Nación).
 - Formato: `;` como separador, `,` como decimal, UTF-8 con BOM; cada fila es una combinación de jurisdicción, departamento, sector y ámbito, con conteos ya ponderados [V].
@@ -77,7 +77,7 @@ Un casillero vacío en `mdesemp_*` se interpreta como cero: los totales reproduc
 
 Estado: A1 a A5 coinciden con la síntesis actualizada en las 20 cifras, al décimo [V]. B1, B4 y B5 coinciden en las pruebas de Python [V]. B2 y B3 se verifican en R durante la fase 2.
 
-**Dos versiones oficiales.** La comunicación de junio de 2025, que reprodujo la prensa, informó 14,2% satisfactorio, 31,2% básico y 54,6% por debajo del básico. La síntesis actualizada a noviembre de 2025 informa 17,5%, 28,0% y 54,3%. Los datos de este proyecto coinciden con la actualizada. No se verificó el motivo de la diferencia entre ambas versiones [P].
+**Dos versiones de las cifras.** Las que difundió la prensa en junio de 2025 informaban 14,2% satisfactorio, 31,2% básico y 54,6% por debajo del básico. La síntesis oficial actualizada a noviembre de 2025 informa 17,5%, 28,0% y 54,3%. Los datos de este proyecto coinciden con la actualizada. No se verificó el motivo de la diferencia [P]. Una nota de esa síntesis indica que el dato de Avanzado de 2022 fue corregido por haberse difundido con un corte estadístico que no respetaba los puntos de corte establecidos; no se verificó si algo similar explica la diferencia en 2024.
 
 ## 6. Análisis
 

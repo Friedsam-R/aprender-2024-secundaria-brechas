@@ -4,7 +4,7 @@ Los archivos de datos **no se suben al repositorio** (`data/raw/` está en `.git
 
 | Campo | Valor |
 |---|---|
-| Nombre original | `2024_Base_APRENDER_-_Censal_-_Secundaria_5-6_año_-_Agregada_-_Desempeños_de_Matematica_in_.csv` |
+| Nombre original | `2024 Base APRENDER - Censal - Secundaria 5-6 año - Agregada - Desempeños de Matematica(in).csv` |
 | Guardar como | `data/raw/aprender_2024_sec_mat.csv` |
 | Dimensión esperada | 1.175 filas x 1.035 columnas |
 | Formato | separador `;`, decimal `,`, UTF-8 con BOM |

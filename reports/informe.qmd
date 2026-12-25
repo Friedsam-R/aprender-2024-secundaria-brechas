@@ -127,7 +127,7 @@ aud |>
   kable(align = "lr")
 ```
 
-**Dos versiones oficiales.** La comunicación de junio de 2025, que reprodujo la prensa, informó 14,2% satisfactorio y 54,6% por debajo del básico a nivel nacional. La síntesis actualizada a noviembre de 2025 informa 17,5% satisfactorio y 54,3% por debajo del básico. Los datos de este informe coinciden con la versión actualizada. No se verificó el motivo de la diferencia entre ambas.
+**Dos versiones de las cifras.** Las que difundió la prensa en junio de 2025 informaban 14,2% satisfactorio y 54,6% por debajo del básico a nivel nacional. La síntesis oficial actualizada a noviembre de 2025 informa 17,5% satisfactorio y 54,3% por debajo del básico. Los datos de este informe coinciden con la actualizada. No se verificó el motivo de la diferencia. Una nota de esa síntesis indica que el dato de Avanzado de 2022 fue corregido por haberse difundido con un corte estadístico que no respetaba los puntos de corte establecidos; no se verificó si algo similar explica la diferencia en 2024.
 
 # Resultados
 
